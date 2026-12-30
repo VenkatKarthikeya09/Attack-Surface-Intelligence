@@ -1,0 +1,9 @@
+scope_id: lab-approved-assets
+owner: portfolio-lab-owner
+approval_ticket: replace-with-approval-reference
+expires_utc: 2027-12-31T23:59:59Z
+targets:
+  - 192.0.2.10
+  - 192.0.2.11
+excluded:
+  - third-party-hosted-assets

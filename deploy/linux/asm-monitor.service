@@ -1,0 +1,9 @@
+[Unit]
+Description=Defensive ASM Passive Monitor (Hardened)
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -m src.asm
+DynamicUser=yes
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true

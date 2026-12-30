@@ -1,0 +1,26 @@
+{
+  "assets_checked": 3,
+  "regression_alerts": 4,
+  "alerts": [
+    {
+      "domain": "example.com",
+      "type": "HEADER_REGRESSION",
+      "detail": "Dropped security header(s): ['CSP']"
+    },
+    {
+      "domain": "app.example.com",
+      "type": "TLS_EXPIRY_THRESHOLD",
+      "detail": "TLS dropped from 20d to 11d"
+    },
+    {
+      "domain": "app.example.com",
+      "type": "DMARC_DOWNGRADE",
+      "detail": "DMARC changed from reject to none"
+    },
+    {
+      "domain": "beta.example.com",
+      "type": "NEW_ASSET",
+      "detail": "New authorized asset observed: beta.example.com"
+    }
+  ]
+}

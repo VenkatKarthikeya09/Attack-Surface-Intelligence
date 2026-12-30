@@ -1,0 +1,1 @@
+{"schema_version":"1.0","assets":[{"ip":"192.0.2.10","hostname":"win-lab.example.test","services":[{"protocol":"tcp","port":22,"state":"open","service":"ssh"},{"protocol":"tcp","port":443,"state":"open","service":"https"}]}]}
